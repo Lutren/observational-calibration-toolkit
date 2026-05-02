@@ -2,8 +2,8 @@
 
 Operational calibration schemas, falsifier templates and null-model examples for observer-aware workflows.
 
-Status: `STAGED_LOCAL_ONLY`. This staging repo is local-only until secret
-scan, path scrub, claims scan, license review and ActionGate approval pass.
+Status: `PUBLICATION_CANDIDATE`. This repo is ready for public push only after
+secret scan, path scrub, claims scan and ActionGate evidence pass.
 
 ## What This Includes
 
@@ -17,7 +17,7 @@ See `PRIVATE_EXCLUSIONS.md`.
 
 ## License
 
-MIT or Apache-2.0 candidate; legal review required.
+MIT License.
 
 ## Next Steps
 
