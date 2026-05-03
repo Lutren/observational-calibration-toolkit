@@ -10,7 +10,7 @@ Operational calibration schemas, falsifier templates and null-model examples for
 |---|---|
 | repo | `observational-calibration-toolkit` |
 | status | `STAGED_LOCAL_ONLY` |
-| license | MIT or Apache-2.0 candidate; legal review required. |
+| license | MIT License. |
 | fixtures | synthetic only |
 | private boundary | see `PRIVATE_EXCLUSIONS.md` |
 
